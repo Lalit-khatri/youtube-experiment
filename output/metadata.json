@@ -1,0 +1,105 @@
+[
+  {
+    "channel_key": "ch1",
+    "channel_name": "SystemSecrets",
+    "format": "16:9 Mid-Length",
+    "title": "Why Supermarkets Put Milk at the Very Back (5 Hidden Design Traps)",
+    "description": "Ever walk into a grocery store for a $4 carton of milk and leave with a $60 receipt? Here are the 5 engineered layout traps supermarkets use to maximize impulse spending.",
+    "tags": [
+      "supermarket psychology",
+      "hidden design",
+      "consumer psychology",
+      "animated explainer",
+      "how stores trick you"
+    ],
+    "video_file": "output/videos/ch1_system_secrets_supermarket_traps.mp4",
+    "thumbnail_file": "output/thumbnails/ch1_system_secrets_thumb.png",
+    "width": 1920,
+    "height": 1080,
+    "duration_sec": 79.63,
+    "size_mb": 6.14
+  },
+  {
+    "channel_key": "ch2",
+    "channel_name": "AtlasOrigins",
+    "format": "9:16 Short",
+    "title": "The Battle of Cannae in 45 Seconds: How Hannibal Trapped 86,000 Romans #shorts",
+    "description": "In 216 BCE, Hannibal Barca was outnumbered nearly 2-to-1 by Rome and executed history's most famous double envelopment. Watch the tactical map unfold in 45 seconds.",
+    "tags": [
+      "battle of cannae",
+      "hannibal",
+      "ancient history",
+      "military tactics",
+      "animated map",
+      "shorts"
+    ],
+    "video_file": "output/videos/ch2_atlas_origins_cannae_short.mp4",
+    "thumbnail_file": null,
+    "width": 1080,
+    "height": 1920,
+    "duration_sec": 44.47,
+    "size_mb": 3.73
+  },
+  {
+    "channel_key": "ch3",
+    "channel_name": "OddsLab",
+    "format": "9:16 Short",
+    "title": "Why the Martingale Betting Strategy Always Fails (1,000 Players Simulated) #shorts",
+    "description": "Doubling your bet after every loss sounds unbeatable — until you run a 1,000-player Monte Carlo simulation on American roulette (18/38 odds).",
+    "tags": [
+      "martingale strategy",
+      "roulette math",
+      "probability paradox",
+      "monte carlo simulation",
+      "casino math",
+      "shorts"
+    ],
+    "video_file": "output/videos/ch3_odds_lab_martingale_short.mp4",
+    "thumbnail_file": null,
+    "width": 1080,
+    "height": 1920,
+    "duration_sec": 55.2,
+    "size_mb": 4.24
+  },
+  {
+    "channel_key": "ch4",
+    "channel_name": "ChordSense",
+    "format": "9:16 Short",
+    "title": "Why One Piano Key Turns a Happy Chord Sad (Hear the Physics) #shorts",
+    "description": "Drop a single note (E4 to Eb4) and C Major instantly becomes C Minor. Hear the live chords and see the 4:5:6 vs 10:12:15 wave-physics ratio.",
+    "tags": [
+      "music theory",
+      "major vs minor",
+      "chord physics",
+      "psychoacoustics",
+      "piano visualizer",
+      "shorts"
+    ],
+    "video_file": "output/videos/ch4_chord_sense_major_vs_minor_short.mp4",
+    "thumbnail_file": null,
+    "width": 1080,
+    "height": 1920,
+    "duration_sec": 41.47,
+    "size_mb": 3.75
+  },
+  {
+    "channel_key": "ch5",
+    "channel_name": "SimArena",
+    "format": "16:9 Mid-Length",
+    "title": "I Simulated 120 Agents in a Supermarket Zombie Outbreak (3 Strategies Tested)",
+    "description": "If a zombie outbreak started inside a supermarket, would scattering, holding the front doors, or sealing the back storage room save the most people? We ran a 120-agent physics simulation over 30 days to find out.",
+    "tags": [
+      "zombie simulation",
+      "agent simulation",
+      "survival strategy",
+      "physics simulator",
+      "supermarket survival"
+    ],
+    "video_file": "output/videos/ch5_sim_arena_supermarket_outbreak.mp4",
+    "thumbnail_file": "output/thumbnails/ch5_sim_arena_thumb.png",
+    "width": 1920,
+    "height": 1080,
+    "duration_sec": 63.23,
+    "size_mb": 6.19
+  }
+]
