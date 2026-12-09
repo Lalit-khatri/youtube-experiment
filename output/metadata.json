@@ -1,5 +1,71 @@
 [
   {
+    "channel_key": "v8_econ_c_1995_barings_bank",
+    "channel_name": "ZelvaEconomics",
+    "format": "9:16 Full-Motion Animated Short",
+    "title": "How One 28-Year-Old Clerk Bankrupted the Queen's Bank (Sold for £1) #shorts",
+    "description": "In 1995, Britain's oldest merchant bank — 233 years of royal history — collapsed overnight and was sold to ING for £1. How a single 28-year-old derivatives trader hid £827 million in losses inside secret Error Account 88888 until the Kobe earthquake shattered his bets.",
+    "tags": [
+      "barings bank",
+      "financial true crime",
+      "economics explained",
+      "finance history",
+      "graphic novel animation",
+      "trading disaster",
+      "shorts"
+    ],
+    "video_file": "output/videos/v8_econ_c_1995_barings_bank_animated.mp4",
+    "thumbnail_file": null,
+    "width": 1080,
+    "height": 1920,
+    "duration_sec": 78.88,
+    "size_mb": 45.62
+  },
+  {
+    "channel_key": "v7_econ_b_1965_vs_2025_house",
+    "channel_name": "ZelvaEconomics",
+    "format": "9:16 Full-Motion Animated Short",
+    "title": "Why Your Grandpa Bought a House on One Salary — And You Can't #shorts",
+    "description": "In 1965, a median new US home cost $20,000 while the median family earned $6,882 — under 3x income. Today, the median new home is ~$410,800 vs. $87,460 median household income. Here is the quiet structural shift from paychecks to assets.",
+    "tags": [
+      "housing affordability",
+      "personal finance",
+      "1965 vs 2025",
+      "real estate economics",
+      "animated finance",
+      "graphic novel animation",
+      "shorts"
+    ],
+    "video_file": "output/videos/v7_econ_b_1965_vs_2025_house_animated.mp4",
+    "thumbnail_file": null,
+    "width": 1080,
+    "height": 1920,
+    "duration_sec": 72.91,
+    "size_mb": 39.12
+  },
+  {
+    "channel_key": "v6_econ_a_1923_hyperinflation",
+    "channel_name": "ZelvaEconomics",
+    "format": "9:16 Full-Motion Animated Short",
+    "title": "A Completely Normal Tuesday in 1923 Germany (200 Billion Marks for Bread) #shorts",
+    "description": "In November 1923, Karl walked into a Berlin café with a suitcase of cash for two cups of coffee — and by the time he finished cup one, he couldn't afford cup two. Wheelbarrows of banknotes, burning cash for heat, 4.2 trillion marks per US dollar, and the morning twelve zeroes vanished overnight.",
+    "tags": [
+      "weimar hyperinflation",
+      "1923 germany",
+      "economics history",
+      "inflation explained",
+      "graphic novel animation",
+      "dark comedy history",
+      "shorts"
+    ],
+    "video_file": "output/videos/v6_econ_a_1923_hyperinflation_animated.mp4",
+    "thumbnail_file": null,
+    "width": 1080,
+    "height": 1920,
+    "duration_sec": 76.29,
+    "size_mb": 43.26
+  },
+  {
     "channel_key": "v5_zelva_old_west_1882_animated",
     "channel_name": "ZelvaOldWest",
     "format": "9:16 Full-Motion Animated Short",
