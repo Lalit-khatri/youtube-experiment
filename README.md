@@ -6,8 +6,9 @@ A **$0 / open-source programmatic YouTube video production repo** exploring high
 
 | Version | Style Reference | Format | Video | Output |
 | :---: | :--- | :---: | :--- | :--- |
-| **V4 (Featured)** | **Zelva Studio** (Dark-Comedy Graphic Novel) | 9:16 3-min Short (176.4s) | *A Completely Normal Tuesday in 1882* (26 shots, 5 locked characters) | `output/videos/v4_zelva_old_west_1882_tuesday.mp4` |
-| **V3** | **Zelva Studio** (Graphic-Novel True Stories) | 9:16 Short (68.3s) | *British Airways Flight 5390: Sucked Out at 17,300 Feet* | `output/videos/v3_zelva_flight5390_short.mp4` |
+| **V5 (Featured — Full Motion)** | **Zelva Studio** (Real I2V Animated Graphic Novel) | 9:16 Short (104.4s, 24fps) | *A Completely Normal Tuesday in 1882* (14 real I2V animated clips, curiosity-gap hook, original Western score) | `output/videos/v5_zelva_old_west_1882_animated.mp4` |
+| **V4 (2.5D Archive)** | **Zelva Studio** (2.5D Ken-Burns Keyframes) | 9:16 3-min Short (176.4s) | *A Completely Normal Tuesday in 1882* (26 shots, 5 locked characters) | `output/videos/v4_zelva_old_west_1882_tuesday.mp4` |
+| **V3 (2.5D Archive)** | **Zelva Studio** (2.5D Keyframe Prototype) | 9:16 Short (68.3s) | *British Airways Flight 5390: Sucked Out at 17,300 Feet* | `output/videos/v3_zelva_flight5390_short.mp4` |
 | **V2** | **MasterMind** (3D PBR Physics Stage) | 9:16 Short (31.8s) | *Can a Steel Viking Axe Split a 9mm Bullet?* | `output/videos/v2_mastermind_3d_bullet_vs_axe_short.mp4` |
 
 ### V3 & V4 Zelva Studio Pipeline (`engine/zelva_studio.py` + `channels/v4_zelva_old_west_1882.py`)

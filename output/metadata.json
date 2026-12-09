@@ -1,5 +1,27 @@
 [
   {
+    "channel_key": "v5_zelva_old_west_1882_animated",
+    "channel_name": "ZelvaOldWest",
+    "format": "9:16 Full-Motion Animated Short",
+    "title": "He Dodged 6 Lethal Disasters in 1882 — Then Stepped Inside His Locked Cabin #shorts",
+    "description": "In 1882, Arthur dodged white snakeroot milk, an exploding magnesium camera studio, arsenic patent medicine, a blacksmith-dentist, a 300-pound river ice block, and a mule-triggered strychnine fire — only to meet his match inside his own locked cabin. 14 fully animated graphic-novel shots with original Western score.",
+    "tags": [
+      "old west history",
+      "animated dark comedy",
+      "graphic novel animation",
+      "1882 frontier",
+      "a million ways to die in the west",
+      "zelva studio style",
+      "shorts"
+    ],
+    "video_file": "output/videos/v5_zelva_old_west_1882_animated.mp4",
+    "thumbnail_file": null,
+    "width": 1080,
+    "height": 1920,
+    "duration_sec": 104.42,
+    "size_mb": 45.47
+  },
+  {
     "channel_key": "v4_zelva_old_west_1882",
     "channel_name": "ZelvaOldWest",
     "format": "9:16 3-Min Short",
