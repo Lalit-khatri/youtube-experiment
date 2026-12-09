@@ -183,6 +183,54 @@ def _draw_vfx(ctx: cairo.Context, vfx: str, w: int, h: int, t: float, local_t: f
             ctx.arc(px, py, r, 0, 2 * math.pi)
             set_hex(ctx, "#FDE68A", 0.16 + 0.12 * math.sin(t * 2.2 + i))
             ctx.fill()
+    elif vfx == "desert_dust":
+        # Warm Old-West ochre dust motes & dry breeze streaks
+        for i in range(30):
+            px = ((i * 173.1 + t * (110.0 + (i % 5) * 45.0)) % (w + 160)) - 80
+            py = ((i * 241.7 + math.sin(t * 1.3 + i) * 35.0) % h)
+            r = 1.8 + (i % 3) * 1.3
+            ctx.arc(px, py, r, 0, 2 * math.pi)
+            set_hex(ctx, "#F5D0A9", 0.16 + 0.08 * math.sin(t * 2.0 + i))
+            ctx.fill()
+    elif vfx == "flash_smoke":
+        # Rising silver magnesium smoke wisps after studio flash explosion
+        for i in range(18):
+            px = (i * 149.0 + math.sin(t * 1.1 + i) * 60.0) % w
+            py = (h - ((local_t * (95.0 + (i % 4) * 35.0) + i * 110.0) % (h + 260)))
+            r = 55.0 + (i % 5) * 28.0
+            ctx.arc(px, py, r, 0, 2 * math.pi)
+            set_hex(ctx, "#E2E8F0", 0.07)
+            ctx.fill()
+    elif vfx == "ice_shatter":
+        # Falling glistening ice chips catching amber dusk lamplight
+        for i in range(36):
+            ft = (local_t + (i % 7) * 0.08)
+            px = (w * 0.5 + math.sin(i * 3.1) * (120 + ft * 280)) % w
+            py = (h * 0.25 + ft * (520 + (i % 5) * 140)) % (h + 120)
+            s = 5.0 + (i % 4) * 3.5
+            ctx.move_to(px, py - s)
+            ctx.line_to(px + s * 0.7, py)
+            ctx.line_to(px, py + s)
+            ctx.line_to(px - s * 0.7, py)
+            ctx.close_path()
+            set_hex(ctx, "#E0F2FE", 0.52)
+            ctx.fill()
+    elif vfx == "fire_sparks":
+        # Rising glowing orange embers & warm flicker from coyote-bait fire
+        flick = 0.5 + 0.5 * math.sin(t * 16.0)
+        rg = cairo.RadialGradient(w * 0.5, h * 0.85, 40, w * 0.5, h * 0.85, h * 0.65)
+        rg.add_color_stop_rgba(0.0, 0.98, 0.45, 0.10, 0.18 + 0.08 * flick)
+        rg.add_color_stop_rgba(1.0, 0.98, 0.45, 0.10, 0.0)
+        ctx.set_source(rg)
+        ctx.rectangle(0, 0, w, h)
+        ctx.fill()
+        for i in range(36):
+            px = (i * 127.0 + math.sin(t * 2.6 + i) * 55.0) % w
+            py = (h - ((t * (180.0 + (i % 6) * 55.0) + i * 93.0) % (h + 120)))
+            r = 2.2 + (i % 3) * 1.4
+            ctx.arc(px, py, r, 0, 2 * math.pi)
+            set_hex(ctx, "#FBBF24" if i % 2 == 0 else "#FB923C", 0.72)
+            ctx.fill()
 
     # Subtle cinematic vignette (keeps focus on characters & makes captions pop)
     vig = cairo.RadialGradient(w * 0.5, h * 0.46, w * 0.34, w * 0.5, h * 0.5, h * 0.72)
@@ -274,25 +322,25 @@ def render_zelva_short(
         tx, ty, rot = 0.0, 0.0, 0.0
 
         if sh.camera == "zoom_in":
-            zoom = lerp(1.02, 1.15, ease_in_out_cubic(p))
+            zoom = lerp(1.07, 1.18, ease_in_out_cubic(p))
         elif sh.camera == "zoom_out":
-            zoom = lerp(1.16, 1.02, ease_out_cubic(p))
+            zoom = lerp(1.19, 1.07, ease_out_cubic(p))
         elif sh.camera == "macro_push":
-            zoom = lerp(1.03, 1.20, ease_in_out_cubic(p))
-            ty = lerp(0.0, -30.0, p)
+            zoom = lerp(1.08, 1.24, ease_in_out_cubic(p))
+            ty = lerp(0.0, -28.0, p)
         elif sh.camera == "pan_left":
-            zoom = 1.12
-            tx = lerp(65.0, -65.0, ease_in_out_cubic(p))
+            zoom = 1.16
+            tx = lerp(55.0, -55.0, ease_in_out_cubic(p))
         elif sh.camera == "pan_right":
-            zoom = 1.12
-            tx = lerp(-65.0, 65.0, ease_in_out_cubic(p))
+            zoom = 1.16
+            tx = lerp(-55.0, 55.0, ease_in_out_cubic(p))
         elif sh.camera == "pan_up":
-            zoom = 1.12
-            ty = lerp(75.0, -75.0, ease_in_out_cubic(p))
+            zoom = 1.16
+            ty = lerp(65.0, -65.0, ease_in_out_cubic(p))
         elif sh.camera == "bank_tilt":
-            zoom = lerp(1.06, 1.16, ease_in_out_cubic(p))
+            zoom = lerp(1.10, 1.19, ease_in_out_cubic(p))
             rot = lerp(-0.025, 0.032, ease_in_out_cubic(p))
-            tx = lerp(-40.0, 40.0, p)
+            tx = lerp(-38.0, 38.0, p)
 
         # Damped handheld / impact camera shake!
         if sh.shake_at >= 0 and local_t >= sh.shake_at:

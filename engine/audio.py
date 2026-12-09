@@ -123,6 +123,43 @@ def synth_sfx(ev: AudioEvent) -> Tuple[List[float], List[float]]:
             left[i] = prev * env * 0.9
             right[i] = prev * env * 0.9
 
+    elif ev.kind == "twang":
+        # Dry Old-West acoustic guitar / jaw-harp bend pluck
+        f0 = (ev.freqs[0] if ev.freqs else 146.83)
+        for i in range(n):
+            t = i / SR
+            p = i / n
+            # Slight downward bluesy pitch bend
+            f = f0 * (1.0 - 0.045 * (p ** 0.7))
+            env = min(1.0, t / 0.006) * math.exp(-p * 3.8)
+            v = (
+                0.55 * math.sin(2 * math.pi * f * t)
+                + 0.28 * math.sin(2 * math.pi * 2 * f * t) * math.exp(-p * 2.0)
+                + 0.14 * math.sin(2 * math.pi * 3 * f * t) * math.exp(-p * 3.5)
+                + 0.08 * math.sin(2 * math.pi * 4 * f * t) * math.exp(-p * 5.0)
+            )
+            left[i] = right[i] = v * env
+
+    elif ev.kind == "crack":
+        # Sharp dry snap (broken tooth, snapped hemp rope, splintering wood)
+        for i in range(n):
+            t = i / SR
+            p = i / n
+            env = math.exp(-p * 22.0)
+            noise = rng.uniform(-1.0, 1.0)
+            tone = math.sin(2 * math.pi * 920 * t) * 0.4 + math.sin(2 * math.pi * 2100 * t) * 0.3
+            left[i] = right[i] = (noise * 0.65 + tone * 0.35) * env
+
+    elif ev.kind == "ping":
+        # Stark metallic nail ping / comedic deadpan freeze glint
+        f0 = (ev.freqs[0] if ev.freqs else 1760.0)
+        for i in range(n):
+            t = i / SR
+            p = i / n
+            env = min(1.0, t / 0.004) * math.exp(-p * 6.5)
+            v = math.sin(2 * math.pi * f0 * t) * 0.7 + math.sin(2 * math.pi * f0 * 2.756 * t) * 0.3
+            left[i] = right[i] = v * env
+
     elif ev.kind == "chord":
         # Rich, warm electric-piano / harmonic pad chord (great for music theory!)
         freqs = ev.freqs or [261.63, 329.63, 392.00]

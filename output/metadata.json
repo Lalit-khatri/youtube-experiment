@@ -1,5 +1,48 @@
 [
   {
+    "channel_key": "v4_zelva_old_west_1882",
+    "channel_name": "ZelvaOldWest",
+    "format": "9:16 3-Min Short",
+    "title": "A Completely Normal Tuesday in 1882 (100 Ways to Die in the Old West) #shorts",
+    "description": "Everyone thinks the Old West was dangerous because of outlaws. In 1882, outlaws didn't even make the top ten — it was the water, the camera flash, the patent medicine, the barber-dentist, the ice wagon, and a mule named Barnaby. 26 graphic-novel shots following Arthur Miller through one ordinary Tuesday in Dustbowl Creek.",
+    "tags": [
+      "old west history",
+      "dark comedy animation",
+      "graphic novel animation",
+      "1882 frontier",
+      "a million ways to die in the west",
+      "zelva studio style",
+      "shorts"
+    ],
+    "video_file": "output/videos/v4_zelva_old_west_1882_tuesday.mp4",
+    "thumbnail_file": null,
+    "width": 1080,
+    "height": 1920,
+    "duration_sec": 176.43,
+    "size_mb": 47.37
+  },
+  {
+    "channel_key": "v3_zelva_flight5390",
+    "channel_name": "ZelvaTrueStories",
+    "format": "9:16 Short",
+    "title": "British Airways Flight 5390: Sucked Out at 17,300 Feet #shorts",
+    "description": "In 1990, the wrong bolts were fitted to a BAC One-Eleven windshield — and at 17,300 feet, Captain Tim Lancaster was blown halfway out of the cockpit while flight attendant Nigel Ogden clung to his legs for 22 minutes.",
+    "tags": [
+      "british airways 5390",
+      "aviation history",
+      "true survival story",
+      "graphic novel animation",
+      "zelva studio style",
+      "shorts"
+    ],
+    "video_file": "output/videos/v3_zelva_flight5390_short.mp4",
+    "thumbnail_file": null,
+    "width": 1080,
+    "height": 1920,
+    "duration_sec": 68.3,
+    "size_mb": 37.26
+  },
+  {
     "channel_key": "ch1",
     "channel_name": "SystemSecrets",
     "format": "16:9 Mid-Length",

@@ -6,15 +6,17 @@ A **$0 / open-source programmatic YouTube video production repo** exploring high
 
 | Version | Style Reference | Format | Video | Output |
 | :---: | :--- | :---: | :--- | :--- |
-| **V3 (Featured)** | **Zelva Studio** (Graphic-Novel True Stories) | 9:16 Short (68.3s) | *British Airways Flight 5390: Sucked Out at 17,300 Feet* | `output/videos/v3_zelva_flight5390_short.mp4` |
+| **V4 (Featured)** | **Zelva Studio** (Dark-Comedy Graphic Novel) | 9:16 3-min Short (176.4s) | *A Completely Normal Tuesday in 1882* (26 shots, 5 locked characters) | `output/videos/v4_zelva_old_west_1882_tuesday.mp4` |
+| **V3** | **Zelva Studio** (Graphic-Novel True Stories) | 9:16 Short (68.3s) | *British Airways Flight 5390: Sucked Out at 17,300 Feet* | `output/videos/v3_zelva_flight5390_short.mp4` |
 | **V2** | **MasterMind** (3D PBR Physics Stage) | 9:16 Short (31.8s) | *Can a Steel Viking Axe Split a 9mm Bullet?* | `output/videos/v2_mastermind_3d_bullet_vs_axe_short.mp4` |
 
-### V3 Zelva Studio Pipeline (`engine/zelva_studio.py` + `channels/v3_zelva_flight5390.py`)
-- **Locked Character Reference + Style Sheet:** `assets/zelva_flight5390/char_ref.jpg` + 10 consistent European ligne-claire graphic-novel panels (`shot01`–`shot10`).
-- **2.5D Motion & VFX Engine:** Oversampled 30fps Cairo camera choreography (`zoom_in`, `zoom_out`, `pan_left/right`, `bank_tilt`, `macro_push`, damped impact camera shake), layered atmospheric VFX (`gale_wind`, `cockpit_alarm`, `sirens`, `dust_warm`, vignette, flash cuts), Piper neural narration (`en_US-ryan-high.onnx`), synthesized SFX & chords, and bold golden-yellow outlined Zelva captions.
+### V3 & V4 Zelva Studio Pipeline (`engine/zelva_studio.py` + `channels/v4_zelva_old_west_1882.py`)
+- **Locked Character Reference + Style Sheet:** Master character turnarounds (`assets/zelva_old_west_1882/west_char_ref.jpg`, `assets/zelva_flight5390/char_ref.jpg`) + consistent European ligne-claire / Moebius graphic-novel panels (`west_shot01`–`west_shot26` for V4; `shot01`–`shot10` for V3).
+- **2.5D Motion & VFX Engine:** Oversampled 30fps Cairo camera choreography (`zoom_in`, `zoom_out`, `pan_left/right`, `bank_tilt`, `macro_push`, damped impact camera shake), layered atmospheric VFX (`desert_dust`, `flash_smoke`, `ice_shatter`, `fire_sparks`, `gale_wind`, `cockpit_alarm`, `sirens`, `dust_warm`, vignette, flash cuts), Piper neural narration (`en_US-ryan-high.onnx`), synthesized Western/cinematic SFX & chords, and bold golden-yellow outlined Zelva captions.
 - **Optional Full-Motion I2V Upgrade (`engine/zelva_i2v.py`):** Drop in a Fal/Wan/Higgsfield API key to convert each keyframe panel into a 3–5s image-to-video clip while reusing the exact same audio, SFX, and caption pipeline.
 
 ```bash
+python3 -m channels.v4_zelva_old_west_1882
 python3 -m channels.v3_zelva_flight5390
 ```
 
