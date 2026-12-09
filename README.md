@@ -1,10 +1,26 @@
 # youtube-experiment
 
-A **$0, 100% open-source, code-driven YouTube video production engine** built to test 5 distinct faceless animated channels without relying on generic AI slideshows.
+A **$0 / open-source programmatic YouTube video production repo** exploring high-performing faceless animated formats.
 
-All 5 channels share one modular Python + Cairo + Piper Neural TTS + FFmpeg pipeline and one reusable 2D vector mascot (**Pip**), so adding new episodes only requires writing a scene spec / simulation parameters.
+## Highlight Prototypes (Ready to Watch)
 
-## The 5 Experimental Channels (Episode #1 Built & Ready)
+| Version | Style Reference | Format | Video | Output |
+| :---: | :--- | :---: | :--- | :--- |
+| **V3 (Featured)** | **Zelva Studio** (Graphic-Novel True Stories) | 9:16 Short (68.3s) | *British Airways Flight 5390: Sucked Out at 17,300 Feet* | `output/videos/v3_zelva_flight5390_short.mp4` |
+| **V2** | **MasterMind** (3D PBR Physics Stage) | 9:16 Short (31.8s) | *Can a Steel Viking Axe Split a 9mm Bullet?* | `output/videos/v2_mastermind_3d_bullet_vs_axe_short.mp4` |
+
+### V3 Zelva Studio Pipeline (`engine/zelva_studio.py` + `channels/v3_zelva_flight5390.py`)
+- **Locked Character Reference + Style Sheet:** `assets/zelva_flight5390/char_ref.jpg` + 10 consistent European ligne-claire graphic-novel panels (`shot01`–`shot10`).
+- **2.5D Motion & VFX Engine:** Oversampled 30fps Cairo camera choreography (`zoom_in`, `zoom_out`, `pan_left/right`, `bank_tilt`, `macro_push`, damped impact camera shake), layered atmospheric VFX (`gale_wind`, `cockpit_alarm`, `sirens`, `dust_warm`, vignette, flash cuts), Piper neural narration (`en_US-ryan-high.onnx`), synthesized SFX & chords, and bold golden-yellow outlined Zelva captions.
+- **Optional Full-Motion I2V Upgrade (`engine/zelva_i2v.py`):** Drop in a Fal/Wan/Higgsfield API key to convert each keyframe panel into a 3–5s image-to-video clip while reusing the exact same audio, SFX, and caption pipeline.
+
+```bash
+python3 -m channels.v3_zelva_flight5390
+```
+
+---
+
+## V1 Multi-Channel 2D Experiments (Archive)
 
 | # | Channel | Format | Episode #1 | Video Output | Thumbnail |
 | :---: | :--- | :---: | :--- | :--- | :--- |
