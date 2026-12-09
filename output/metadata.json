@@ -1,5 +1,71 @@
 [
   {
+    "channel_key": "long_c_1995_barings_bank",
+    "channel_name": "ZelvaEconomics",
+    "format": "16:9 8-Min Long-Form Documentary",
+    "title": "How One 28-Year-Old Clerk Bankrupted the Queen's Bank (Sold for £1)",
+    "description": "In February 1995, Britain's oldest merchant bank — founded in 1762, financier of the Louisiana Purchase and the Napoleonic Wars — collapsed overnight and was sold to ING for £1. Follow the full animated true-crime breakdown of secret Error Account 88888, ignored 1994 audit warnings, short straddles on the Nikkei 225, and the 5:46 AM Kobe earthquake that wiped out £827 million (~$1.4 billion).",
+    "tags": [
+      "barings bank collapse",
+      "financial true crime",
+      "economics documentary",
+      "finance history",
+      "animated documentary",
+      "graphic novel animation",
+      "kobe earthquake 1995"
+    ],
+    "video_file": "output/longform/long_c_1995_barings_bank_16x9_1080p.mp4",
+    "thumbnail_file": null,
+    "width": 1920,
+    "height": 1080,
+    "duration_sec": 528.25,
+    "size_mb": 282.89
+  },
+  {
+    "channel_key": "long_b_1965_vs_2025_house",
+    "channel_name": "ZelvaEconomics",
+    "format": "16:9 8-Min Long-Form Documentary",
+    "title": "Why Your Grandpa Bought a House on One Salary — And You Can't",
+    "description": "In 1965, a median new US home cost $20,000 while the median family earned $6,882 (under 3x income). In 2025, the median new home hovered near $410,800 against $87,460 median household income. Using verified US Census and FRED data, this animated documentary traces the five structural shifts — 1971 fiat expansion, dual-income bidding, the post-2008 supply drought, 2021 rate lock-in, and tuition inflation — that turned starter homes into asset-class trophies.",
+    "tags": [
+      "housing affordability",
+      "1965 vs 2025 economy",
+      "personal finance documentary",
+      "real estate economics",
+      "why houses are so expensive",
+      "animated economics",
+      "graphic novel documentary"
+    ],
+    "video_file": "output/longform/long_b_1965_vs_2025_house_16x9_1080p.mp4",
+    "thumbnail_file": null,
+    "width": 1920,
+    "height": 1080,
+    "duration_sec": 509.83,
+    "size_mb": 277.8
+  },
+  {
+    "channel_key": "long_a_1923_hyperinflation",
+    "channel_name": "ZelvaEconomics",
+    "format": "16:9 8-Min Long-Form Documentary",
+    "title": "A Completely Normal Tuesday in 1923 Germany — How Money Actually Dies",
+    "description": "In November 1923, Karl walked into a Berlin café with a suitcase of cash for two cups of coffee — and couldn't afford cup two after finishing cup one. From 132 billion gold marks in reparations and the 1923 Ruhr strike to 201-billion-mark bread loaves, stolen wheelbarrows, burning cash for heat, 4.2 trillion marks per US dollar, and the overnight Rentenmark reset that wiped twelve zeroes off the currency.",
+    "tags": [
+      "weimar hyperinflation",
+      "1923 germany",
+      "how money dies",
+      "economics documentary",
+      "inflation history",
+      "rentenmark",
+      "animated documentary"
+    ],
+    "video_file": "output/longform/long_a_1923_hyperinflation_16x9_1080p.mp4",
+    "thumbnail_file": null,
+    "width": 1920,
+    "height": 1080,
+    "duration_sec": 521.25,
+    "size_mb": 301.2
+  },
+  {
     "channel_key": "v8_econ_c_1995_barings_bank",
     "channel_name": "ZelvaEconomics",
     "format": "9:16 Full-Motion Animated Short",

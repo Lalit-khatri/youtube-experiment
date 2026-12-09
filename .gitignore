@@ -6,3 +6,4 @@ __pycache__/
 tmp/
 *.tmp.wav
 *.tmp.mp4
+output/longform/
